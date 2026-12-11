@@ -1,2 +1,3 @@
-# pizzaria-venusta-24650d
-Pizzaria em Parque Ribeirao Preto, Ribeirao Preto - site oficial
+# Pizzaria Venusta
+
+Site gerado com dados publicos do Google Maps. Layout: Restaurante.

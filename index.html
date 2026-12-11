@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzaria Venusta — Pizzaria em Ribeirao Preto</title>
+<meta name="description" content="Pizzaria Venusta: Pizzaria. Parque Ribeirao Preto, Ribeirao Preto. nota 4,6 no Google. endereço, horários, fotos e contato">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23f6ede0'%2F%3E%3Ctext%20x%3D'32'%20y%3D'41'%20font-family%3D'Georgia%2C%20serif'%20font-size%3D'26'%20font-weight%3D'700'%20fill%3D'%23241a15'%20text-anchor%3D'middle'%3EPV%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&amp;family=Karla:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f7efe2;--cream-2:#efe2cf;--wine:#3b1519;--wine-2:#2a0f12;--gold:#c79a54;--terra:#a3452f;--ink:#241a15;--muted:#6f6052;--line:rgba(36,26,21,.17);--serif:"Fraunces",Georgia,serif;--sans:"Karla",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1160px,calc(100% - 80px));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--cream);color:var(--wine);padding:12px 18px;z-index:99}
+.skip:focus{left:20px;top:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:5;color:#fbf3e6;border-bottom:1px solid rgba(251,243,230,.22)}
+.header-inner{min-height:88px;display:flex;align-items:center;gap:34px}
+.brand{font-family:var(--serif);font-size:25px;font-weight:500;letter-spacing:-.02em;text-decoration:none;margin-right:auto;line-height:1.1;max-width:38%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{display:flex;gap:28px}
+nav a{font-size:13px;text-decoration:none;color:rgba(251,243,230,.78);padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover{color:#fff;border-color:var(--gold)}
+.header-cta{border:1px solid rgba(251,243,230,.6);padding:11px 17px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,color .2s}
+.header-cta:hover{background:var(--cream);color:var(--wine)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;background:var(--wine);color:#fbf3e6;overflow:hidden}
+.hero-media{position:absolute;inset:0;background:var(--wine)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,9,11,.5) 0%,transparent 32%),linear-gradient(90deg,rgba(28,9,11,.92) 0%,rgba(36,12,14,.55) 48%,rgba(36,12,14,.18) 100%),linear-gradient(0deg,rgba(28,9,11,.92) 0%,transparent 42%)}
+.hero-photo,.hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo{filter:saturate(.82) contrast(1.04)}
+.hero-fallback{display:grid;place-items:center;background:radial-gradient(circle at 72% 30%,#5d262b 0,#2a0f12 62%);font-family:var(--serif);font-size:150px;color:rgba(199,154,84,.35);letter-spacing:-.06em}
+.hero-inner{position:relative;z-index:2;width:min(1160px,calc(100% - 80px));margin:0 auto;padding:190px 0 70px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;align-items:end}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(64px,8.4vw,128px);line-height:.88;letter-spacing:-.045em;max-width:12ch;margin:20px 0 22px}
+.hero h1.long{font-size:clamp(54px,7vw,108px)}
+.hero-headline{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,30px);line-height:1.25;color:var(--gold);max-width:24ch;margin-bottom:16px}
+.hero-intro{font-size:16px;line-height:1.75;color:rgba(251,243,230,.94);max-width:47ch;text-shadow:0 1px 3px rgba(0,0,0,.8),0 6px 24px rgba(0,0,0,.55)}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:24px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--cream);color:var(--wine);text-decoration:none;padding:15px 24px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--cream);transition:background .2s,color .2s}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--wine-2)}
+.link-ghost{font-size:13px;text-decoration:none;color:#fbf3e6;border-bottom:1px solid rgba(199,154,84,.9);padding-bottom:3px;text-shadow:0 1px 3px rgba(0,0,0,.8),0 4px 18px rgba(0,0,0,.55)}
+.proof{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:24px;font-size:13px;color:rgba(251,243,230,.92);text-shadow:0 1px 3px rgba(0,0,0,.8),0 4px 18px rgba(0,0,0,.55)}
+.proof .stars{color:var(--gold);font-size:12px;letter-spacing:.1em}
+.proof strong{color:#fbf3e6}
+.reserve-card{background:var(--cream);color:var(--ink);padding:26px 24px 22px;border-top:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.reserve-card .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.reserve-card h2{font-family:var(--serif);font-size:29px;font-weight:500;line-height:1.05;margin:8px 0 4px}
+.reserve-card .today{font-family:var(--serif);font-size:20px;color:var(--wine);margin:10px 0 4px}
+.reserve-card p{font-size:13px;line-height:1.6;color:var(--muted)}
+.reserve-card .btn{width:100%;margin-top:16px;background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.reserve-card .btn:hover{background:var(--terra);border-color:var(--terra)}
+.reserve-address{border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:12px;color:var(--muted);line-height:1.55}
+.hero-foot{background:var(--cream);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr)}
+.hero-facts div{padding:18px 26px;border-right:1px solid var(--line);font-size:13px;color:var(--muted)}
+.hero-facts div:first-child{padding-left:0}
+.hero-facts div:last-child{border-right:0;text-align:right;padding-right:0}
+.hero-facts strong{display:block;color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.section{padding:100px 0}
+.house-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:90px;align-items:start}
+.house-statement{position:sticky;top:40px}
+.house-statement .big{font-family:var(--serif);font-size:clamp(36px,4.1vw,56px);line-height:1.04;letter-spacing:-.025em;font-weight:400;max-width:12ch}
+.house-statement .big em{color:var(--terra)}
+.house-statement .ornament{margin-top:28px;width:90px;height:1px;background:var(--gold);position:relative}
+.house-statement .ornament::after{content:"";position:absolute;left:43px;top:-3px;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.house-body h2{font-family:var(--serif);font-size:34px;font-weight:500;line-height:1.1;margin-bottom:16px}
+.house-body p{font-size:15px;line-height:1.8;color:var(--muted);max-width:50ch}
+.house-body p+p{margin-top:14px}
+.chips{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--line);padding:7px 11px;font-size:12px;color:var(--wine)}
+.menu{background:var(--cream-2);padding:96px 0}
+.menu-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:44px}
+.menu-head h2{font-family:var(--serif);font-size:clamp(40px,4.6vw,64px);font-weight:500;line-height:1;letter-spacing:-.03em;max-width:13ch;margin-top:12px}
+.menu-head p{font-size:14px;line-height:1.7;color:var(--muted);max-width:34ch;text-align:right}
+.menu-grid{columns:2;column-gap:64px}
+.service{break-inside:avoid;padding:22px 0 24px;border-top:1px solid rgba(36,26,21,.3);position:relative}
+.service::before{content:"";position:absolute;left:0;top:-4px;width:7px;height:7px;background:var(--gold)}
+.service-name{font-family:var(--serif);font-size:25px;font-weight:500;line-height:1.15;padding-left:16px}
+.service-desc{font-size:14px;line-height:1.7;color:var(--muted);padding-left:16px;margin-top:5px;max-width:38ch}
+.steps-band{background:var(--wine);color:var(--cream);padding:78px 0}
+.steps-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:40px}
+.steps-head h2{font-family:var(--serif);font-size:clamp(34px,4vw,52px);font-weight:500;line-height:1;letter-spacing:-.02em;margin-top:10px}
+.steps-head p{font-size:14px;color:rgba(247,239,226,.62);max-width:30ch;text-align:right}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(247,239,226,.22)}
+.step{padding:28px 30px 0;border-right:1px solid rgba(247,239,226,.15)}
+.step:first-child{padding-left:0}
+.step:last-child{border-right:0;padding-right:0}
+.step-num{font-family:var(--serif);font-size:54px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--gold);display:block;margin-bottom:18px}
+.step h3{font-family:var(--serif);font-size:23px;font-weight:500;margin-bottom:7px}
+.step p{font-size:13px;line-height:1.7;color:rgba(247,239,226,.65);max-width:30ch}
+.reviews{padding:96px 0 88px}
+.reviews-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:40px}
+.reviews-head h2{font-family:var(--serif);font-size:clamp(38px,4.4vw,60px);font-weight:500;line-height:1;letter-spacing:-.03em;max-width:13ch;margin-top:12px}
+.reviews-note{font-size:12px;color:var(--muted);line-height:1.6;max-width:25ch;text-align:right}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:46px}
+.review{margin:0;position:relative;padding-top:34px;border-top:1px solid rgba(36,26,21,.3)}
+.review::before{content:"“";position:absolute;top:10px;left:-3px;font-family:var(--serif);font-size:58px;line-height:1;color:var(--gold)}
+.review-stars{color:var(--terra);font-size:11px;letter-spacing:.12em}
+.review-text{margin:12px 0 20px}
+.review-text p{font-family:var(--serif);font-size:19px;font-weight:400;line-height:1.5;color:#30231c}
+.review-by{display:flex;align-items:center;gap:10px;font-size:12px}
+.review-avatar{width:30px;height:30px;border-radius:50%;background:var(--wine);color:var(--cream);display:grid;place-items:center;font-family:var(--serif);font-size:11px}
+.review-by strong{display:block;font-weight:700;font-size:12px}
+.review-by small{display:block;color:var(--muted);font-size:11px}
+.visit{background:var(--wine);color:var(--cream);padding:82px 0}
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:start}
+.visit h2{font-family:var(--serif);font-size:clamp(38px,4.3vw,58px);font-weight:500;line-height:1.02;letter-spacing:-.025em;max-width:13ch;margin:14px 0 20px}
+.visit .eyebrow{color:var(--gold)}
+.visit-copy p{font-size:15px;line-height:1.8;color:rgba(247,239,226,.68);max-width:42ch}
+.hours-table{width:100%;border-collapse:collapse;font-size:14px;color:var(--cream)}
+.hours-table th,.hours-table td{padding:10px 0;border-bottom:1px solid rgba(247,239,226,.18);text-align:left;font-weight:400}
+.hours-table td{text-align:right;color:rgba(247,239,226,.65)}
+.hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--gold);font-weight:700}
+.today-tag{display:inline-block;margin-left:6px;border:1px solid var(--gold);color:var(--gold);font-size:9px;letter-spacing:.08em;text-transform:uppercase;padding:1px 5px;vertical-align:1px}
+.visit-card{border:1px solid rgba(247,239,226,.28);padding:28px}
+.visit-card .address-line{font-family:var(--serif);font-size:24px;line-height:1.35;margin:10px 0 12px}
+.visit-card p{font-size:13px;line-height:1.7;color:rgba(247,239,226,.62)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(247,239,226,.5);color:var(--cream);text-decoration:none;padding:12px 17px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn-outline:hover{background:var(--cream);color:var(--wine)}
+.faq{padding:86px 0}
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:80px;align-items:start}
+.faq h2{font-family:var(--serif);font-size:clamp(34px,3.8vw,50px);line-height:1.02;font-weight:500;letter-spacing:-.02em;margin-top:12px}
+.faq-list{border-top:1px solid rgba(36,26,21,.35)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;font-size:15px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-mark{width:12px;height:12px;position:relative;flex:none}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;background:var(--terra);left:0;top:5px;width:12px;height:1px}
+.faq-mark::after{transform:rotate(90deg);transition:transform .2s}
+.faq-item[open] .faq-mark::after{transform:rotate(0)}
+.faq-item p{font-size:14px;line-height:1.75;color:var(--muted);padding:0 30px 22px 0;max-width:60ch}
+.cta{background:var(--terra);color:var(--cream);padding:74px 0}
+.cta-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.cta h2{font-family:var(--serif);font-size:clamp(42px,5.2vw,74px);line-height:.96;letter-spacing:-.03em;font-weight:500;max-width:14ch}
+.cta p{margin-top:14px;font-size:14px;color:rgba(247,239,226,.75);max-width:40ch}
+.cta .btn{flex:none;background:var(--cream);color:var(--terra);border-color:var(--cream)}
+.cta .btn:hover{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+footer{padding:30px 0;font-size:12px;color:var(--muted)}
+.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-grid strong{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:500;display:block;margin-bottom:3px}
+@media(max-width:980px){
+.wrap{width:calc(100% - 48px)}
+.header-inner{min-height:74px;gap:20px}
+.brand{max-width:45%}
+nav{display:none}
+.hero{min-height:0}
+.hero-media::after{background:linear-gradient(180deg,rgba(28,9,11,.62) 0%,rgba(28,9,11,.3) 38%,rgba(28,9,11,.3) 100%),linear-gradient(90deg,rgba(28,9,11,.9) 0%,rgba(36,12,14,.58) 62%,rgba(36,12,14,.28) 100%)}
+.hero-inner{grid-template-columns:1fr;gap:34px;padding:160px 0 46px;width:calc(100% - 48px)}
+.hero h1{font-size:clamp(58px,11vw,96px);max-width:14ch}
+.reserve-card{max-width:380px}
+.hero-facts{grid-template-columns:1fr}
+.hero-facts div{padding:14px 0;border-right:0;border-bottom:1px solid var(--line);text-align:left}
+.hero-facts div:last-child{border-bottom:0;text-align:left}
+.house-grid,.visit-grid,.faq-grid{grid-template-columns:1fr;gap:44px}
+.house-statement{position:static}
+.menu-grid{columns:1}
+.review-grid{grid-template-columns:1fr;gap:26px}
+.steps{grid-template-columns:1fr}
+.step{border-right:0;border-bottom:1px solid rgba(247,239,226,.15);padding:24px 0}
+.step:last-child{border-bottom:0}
+.steps-head,.menu-head,.reviews-head{display:block}
+.steps-head p,.menu-head p,.reviews-note{text-align:left;margin-top:10px}
+.cta-grid{display:block}
+.cta .btn{margin-top:26px}
+}
+@media(max-width:640px){
+.wrap,.hero-inner{width:calc(100% - 32px)}
+.header-cta{padding:9px 11px;font-size:9px}
+.brand{font-size:21px;max-width:58%}
+.hero-inner{padding-top:128px}
+.hero h1{font-size:52px}
+.hero h1.long{font-size:44px}
+.hero-headline{font-size:21px}
+.hero-actions{gap:16px}
+.section,.menu,.reviews,.faq{padding:64px 0}
+.visit{padding:60px 0}
+.steps-band{padding:56px 0}
+.cta{padding:56px 0}
+.footer-grid{display:block}
+.footer-grid>div+div{margin-top:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<style id="gm-extra-style">
+
+.gmx{--g-bg:#f6ede0;--g-ink:#241a15;--g-muted:#6c6153;--g-line:rgba(30,30,25,.16);--g-card:#fff;--g-muted:color-mix(in srgb, #241a15 62%, #f6ede0);--g-line:color-mix(in srgb, #241a15 16%, #f6ede0);--g-card:color-mix(in srgb, #f6ede0 92%, #241a15);background:var(--g-bg);color:var(--g-ink);padding:clamp(64px,8vw,106px) 0;border-top:1px solid var(--g-line);font-family:var(--sans,var(--body,Arial,sans-serif));line-height:1.6}
+.gmx+.gmx{padding-top:clamp(42px,5vw,70px)}
+.gmx-wrap{width:min(1180px,calc(100% - 80px));margin:0 auto;min-width:0}
+.gmx-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 64px;align-items:end;margin-bottom:34px}
+.gmx-kicker{grid-column:1/-1;margin:0;color:var(--g-muted);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.gmx-head h2{margin:0;font-family:var(--serif,var(--display,Georgia,serif));font-size:clamp(32px,4.2vw,58px);line-height:1.02;letter-spacing:-.035em;font-weight:500;max-width:16ch}
+.gmx-head>p:last-child{margin:0;color:var(--g-muted);font-size:14px;line-height:1.7;max-width:48ch;justify-self:end}
+.gmx-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.gmx-shot{margin:0;min-width:0;background:var(--g-card);border:1px solid var(--g-line);box-shadow:0 12px 30px rgba(20,18,14,.05);overflow:hidden}
+.gmx-shot:only-child{max-width:780px}
+.gmx-shot a{display:block;background:color-mix(in srgb,var(--g-ink) 6%,var(--g-bg));overflow:hidden}
+.gmx-shot img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.gmx-shot a:hover img{transform:scale(1.035)}
+.gmx-shot figcaption{padding:11px 13px 12px;font-size:11px;line-height:1.45;color:var(--g-muted);border-top:1px solid var(--g-line)}
+.gmx-source{margin:20px 0 0;font-size:10px;line-height:1.6;color:var(--g-muted);letter-spacing:.01em}
+.gmx-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.gmx-card{background:var(--g-card);border:1px solid var(--g-line);padding:22px 22px 24px;min-width:0}
+.gmx-card-wide{grid-column:1/-1}
+.gmx-card h3{margin:0 0 16px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--g-muted);font-family:inherit}
+.gmx-card h4{margin:16px 0 8px;font-size:12px;letter-spacing:.02em;font-weight:700}
+.gmx-card h4:first-child{margin-top:0}
+.gmx-copy{margin:0;font-size:14px;line-height:1.75;color:color-mix(in srgb,var(--g-ink) 84%,var(--g-bg));white-space:pre-line}.gmx-card-wide .gmx-copy{max-width:78ch}
+.gmx-tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0}
+.gmx-tags li{font-size:11px;line-height:1.35;padding:7px 10px;border:1px solid var(--g-line);border-radius:999px;color:var(--g-ink);background:color-mix(in srgb,var(--g-bg) 85%,var(--g-ink))}
+.gmx-rows{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.gmx-rows li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;font-size:13px;border-bottom:1px solid var(--g-line);padding-bottom:9px}
+.gmx-rows li:last-child{border-bottom:0;padding-bottom:0}
+.gmx-rows li>span{color:var(--g-muted);min-width:74px}
+.gmx-rows a,.gmx-link{color:var(--g-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:600;overflow-wrap:anywhere}
+.gmx-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:12px}
+.gmx-hours{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.gmx-hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--g-line);font-size:12px}
+.gmx-hours li span{color:var(--g-muted)}
+.gmx-hours li strong{font-weight:600;text-align:right}
+.gmx-hours .is-today{color:var(--g-ink)}
+.gmx-hours .is-today span{color:var(--g-ink);font-weight:700}
+.gmx-hours .is-closed strong{font-weight:400;color:var(--g-muted)}
+.gmx-rating{display:flex;gap:22px;align-items:baseline;flex-wrap:wrap;margin-bottom:15px}
+.gmx-rating>div{display:flex;flex-direction:column;gap:2px}
+.gmx-rating strong{font-family:var(--serif,var(--display,Georgia,serif));font-size:44px;line-height:1;font-weight:500}
+.gmx-stars{color:var(--g-ink);font-size:11px;letter-spacing:.1em}
+.gmx-rating p{margin:0;color:var(--g-muted);font-size:12px}
+.gmx-bars{list-style:none;margin:0;padding:0;display:grid;gap:7px;max-width:560px}
+.gmx-bars li{display:grid;grid-template-columns:72px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-bar-track{height:5px;background:color-mix(in srgb,var(--g-ink) 10%,var(--g-bg));border-radius:999px;overflow:hidden;display:block}
+.gmx-bar-fill{display:block;height:100%;background:var(--g-ink);border-radius:999px}
+.gmx-bar-count{text-align:right;font-variant-numeric:tabular-nums}
+.gmx-about-group+.gmx-about-group{margin-top:16px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-price{font-family:var(--serif,var(--display,Georgia,serif));font-size:30px;line-height:1;margin:0 0 8px}
+.gmx-note{font-size:11px;color:var(--g-muted);margin:0}
+.gmx-fold,.gmx-technical{margin-top:14px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-fold summary,.gmx-technical summary{cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--g-muted);list-style-position:outside}
+.gmx-fold[open] summary,.gmx-technical[open] summary{margin-bottom:14px}
+.gmx-popular{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.gmx-popular-day h4{margin:0 0 7px;font-size:11px;color:var(--g-muted);text-transform:uppercase;letter-spacing:.08em}
+.gmx-popular-day ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.gmx-popular-day li{display:grid;grid-template-columns:32px minmax(0,1fr) 34px;gap:7px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-popular-day b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.gmx-technical dl{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:8px 20px;margin:0;font-size:11px}
+.gmx-technical dt{color:var(--g-muted)}
+.gmx-technical dd{margin:0;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px}
+.gmx-technical dd a{overflow-wrap:anywhere}
+.review-text p{white-space:pre-line}
+@media (max-width:860px){.gmx-head{grid-template-columns:1fr;gap:12px}.gmx-head>p:last-child{justify-self:start}.gmx-wrap{width:min(1180px,calc(100% - 48px))}.gmx-hours{grid-template-columns:1fr}}
+@media (max-width:600px){.gmx{padding:54px 0}.gmx-wrap{width:calc(100% - 32px)}.gmx-gallery-grid{grid-template-columns:1fr}.gmx-shot:only-child{max-width:none}.gmx-card{padding:18px}.gmx-data-grid{grid-template-columns:1fr}.gmx-card-wide{grid-column:auto}.gmx-popular{grid-template-columns:1fr}.gmx-rating strong{font-size:38px}.gmx-hours li{font-size:11px}.gmx-technical dl{grid-template-columns:1fr;gap:2px}.gmx-technical dd{margin-bottom:7px}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio">Pizzaria Venusta</a>
+    <nav aria-label="Navegação principal">
+      <a href="#casa">A casa</a>
+      <a href="#mesa">Na mesa</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visita">Visita</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5516988775135" target="_blank" rel="noopener">Reservar</a>
+  </div>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="hero-media"><img class="hero-photo" src="assets/foto-1.jpg" alt="Pizzaria Venusta — Pizzaria em Ribeirao Preto" loading="eager" decoding="async"></div>
+  <div class="hero-inner">
+    <div>
+      <p class="eyebrow">Pizzaria · Ribeirao Preto</p>
+      <h1 class="">Pizzaria Venusta</h1>
+      <p class="hero-headline">Comida de verdade, servida sem pressa.</p>
+      <p class="hero-intro">Pizzaria Venusta é uma casa em Parque Ribeirao Preto, Ribeirao Preto para almoçar, jantar e ficar mais um pouco. Mesa posta, cozinha aberta e atendimento que não tem hora para acabar.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5516988775135" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+        <a class="link-ghost" href="#mesa">Ver o que servimos</a>
+      </div>
+      <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4,6</strong> no Google <span aria-hidden="true">·</span> 192 avaliações</p>
+    </div>
+    <aside class="reserve-card" aria-label="Reserva e horário de hoje">
+      <span class="label">Hoje na casa</span>
+      <h2>Uma mesa para você.</h2>
+      <p class="today">18:00–00:20</p>
+      <p>Chame no WhatsApp para reservar. A gente confirma o horário e guarda sua mesa.</p>
+      <a class="btn" href="https://wa.me/5516988775135" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+      <div class="reserve-address">Av. Luzitana, 1050, Parque Ribeirao Preto, Ribeirão Preto - São Paulo, 14031-240</div>
+    </aside>
+  </div>
+</section>
+<div class="hero-foot">
+  <div class="wrap hero-facts">
+    <div><strong>Na mesa</strong>Almoço e jantar, com calma.</div>
+    <div><strong>Reserva</strong>Pelo WhatsApp, sem taxa.</div>
+    <div><strong>Onde</strong>Parque Ribeirao Preto, Ribeirao Preto</div>
+  </div>
+</div>
+<section class="section" id="casa">
+  <div class="wrap house-grid">
+    <div class="house-statement">
+      <p class="eyebrow">A casa</p>
+      <p class="big">Comida feita para <em>dividir a mesa.</em></p>
+      <div class="ornament" aria-hidden="true"></div>
+    </div>
+    <div class="house-body">
+      <h2>Uma cozinha de bairro, com cuidado de casa.</h2>
+      <p>A cozinha trabalha em ritmo de casa: o prato sai quando fica pronto, a porção é honesta e ninguém apressa a sobremesa.</p>
+      <p>O cardápio acompanha o que chega fresco. Quem senta para almoçar pode ficar para o café; quem vem jantar encontra a mesma mesa, com o mesmo cuidado.</p>
+      <ul class="chips"><li>Assento com acessibilidade para pessoas em cadeira de rodas</li><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+    </div>
+  </div>
+</section>
+<section class="menu" id="mesa">
+  <div class="wrap">
+    <div class="menu-head">
+      <div><p class="eyebrow">Na mesa</p><h2>O que sai da nossa cozinha.</h2></div>
+      <p>Pratos e serviços da casa. O cardápio do dia é contado no WhatsApp antes de você sair de casa.</p>
+    </div>
+    <div class="menu-grid"><article class="service"><h3 class="service-name">Almoço</h3><p class="service-desc">Prato do dia, porção para dividir e a pausa no meio da rotina.</p></article><article class="service"><h3 class="service-name">Jantar</h3><p class="service-desc">Mesa para dois, para a família ou para os amigos.</p></article><article class="service"><h3 class="service-name">Reservas</h3><p class="service-desc">Combine data, horário e número de pessoas pelo WhatsApp.</p></article><article class="service"><h3 class="service-name">Encontros</h3><p class="service-desc">Almoços e jantares em grupo, combinados com antecedência.</p></article><article class="service"><h3 class="service-name">Sobremesas</h3><p class="service-desc">Doces da casa para terminar a refeição sem pressa.</p></article><article class="service"><h3 class="service-name">Bebidas</h3><p class="service-desc">Opções para acompanhar o almoço, o jantar ou só a conversa.</p></article></div>
+  </div>
+</section>
+<section class="steps-band">
+  <div class="wrap">
+    <div class="steps-head">
+      <div><p class="eyebrow">Como funciona</p><h2>Da reserva à sobremesa.</h2></div>
+      <p>Simples assim: você escolhe o horário, a gente guarda a mesa e cuida do resto.</p>
+    </div>
+    <ol class="steps"><li class="step"><span class="step-num" aria-hidden="true">01</span><div class="step-body"><h3>Escolha o horário</h3><p>Chame no WhatsApp com a data e o número de pessoas.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">02</span><div class="step-body"><h3>Confirme a mesa</h3><p>A casa responde com a disponibilidade e guarda sua mesa.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">03</span><div class="step-body"><h3>Venha com fome</h3><p>No dia, é só chegar no horário combinado e aproveitar.</p></div></li></ol>
+  </div>
+</section>
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div><p class="eyebrow">Quem já sentou à mesa</p><h2>Histórias de quem voltou.</h2></div>
+      <p class="reviews-note">Avaliações públicas de clientes no Google. Cada uma é de quem esteve na casa.</p>
+    </div>
+    <div class="review-grid"><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Pizza muito boa. Bem recheada, Massa leve eu recomendo.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">CW</span><span><strong>Charles william</strong><small>4 meses atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="4 de 5">★★★★☆</div><blockquote class="review-text"><p>&ldquo;Estou viciada em pedir na pizza de lombo, é deliciosa!!! Só uma observação a pizzaria, a maioria da pizzaria tem a opção com lombo com catupiry, e quando peço o adicional acaba saindo mais cara de outros locais! Acho que podiam pensar em adequar! Para melhorar!&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">SA</span><span><strong>Sthefaniee Almeida</strong><small>11 meses atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="1 de 5">★☆☆☆☆</div><blockquote class="review-text"><p>&ldquo;Infelizmente eu gostava muito de ir nesta pizzaria , mas depois desse dia não vou mais . eles aumentaram o valor e diminuiram o tamanho. Achei que estava comendo uma pizza pequena de tão minúscula, viemos embora com fome , perdeu um cliente que pedia ou qdo não ia pessoalmente comer. Isso que é querer tirar vantagem sem ser o correto. É triste ver um lugar que eu gostava tanto mudando para pior. Já indiquei essa pizzaria para várias pessoas, mas agora não posso mais recomendá-la.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">PC</span><span><strong>Priscila Concheta Martins Silva</strong><small>um ano atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Tudo nota mil, atendimento, agilidade com a entrega, simplesmente tudo sensacional. Todas as comidas com explosão de sabores!!! Indico sempre 🤩&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">JS</span><span><strong>Jamilly Souza</strong><small>um ano atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;perfeito! suco de morango ótimo&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">MR</span><span><strong>Mayara Rodrigues</strong><small>11 meses atrás</small></span></figcaption></figure></div>
+  </div>
+</section>
+<section class="visit" id="visita">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Funcionamento</p>
+      <h2>Quando a cozinha está aberta.</h2>
+      <p class="visit-copy">Reserve com antecedência para o jantar e para grupos. No almoço, a casa recebe por ordem de chegada — mas uma mensagem antes ajuda a organizar.</p>
+      <table class="hours-table"><tbody><tr class=""><th scope="row">Segunda-feira</th><td>18:00–00:20</td></tr><tr class=""><th scope="row">Terça-feira</th><td>18:00–00:20</td></tr><tr class=""><th scope="row">Quarta-feira</th><td>17:00–00:20</td></tr><tr class=""><th scope="row">Quinta-feira</th><td>18:00–00:20</td></tr><tr class="is-today"><th scope="row">Sexta-feira <span class="today-tag">hoje</span></th><td>18:00–00:20</td></tr><tr class=""><th scope="row">Sábado</th><td>18:00–00:20</td></tr><tr class=""><th scope="row">Domingo</th><td>18:00–00:20</td></tr></tbody></table>
+    </div>
+    <div class="visit-card">
+      <p class="eyebrow">Onde fica</p>
+      <p class="address-line">Av. Luzitana, 1050, Parque Ribeirao Preto, Ribeirão Preto - São Paulo, 14031-240</p>
+      <p>Estamos em Parque Ribeirao Preto, Ribeirao Preto. Chame no WhatsApp para reservar ou tirar dúvidas sobre o cardápio do dia.</p>
+      <div class="visit-actions">
+        <a class="btn" href="https://wa.me/5516988775135" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+        <a class="btn-outline" href="https://www.google.com/maps/place/Pizzaria+Venusta/@-21.1990561,-47.8373261,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bfd1a8c5b661:0xd1a7ac1674d00805!8m2!3d-21.1990561!4d-47.8373261!16s%2Fg%2F11h6ys38g7?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Antes de vir</p><h2>Perguntas de quem está chegando.</h2></div>
+    <div class="faq-list"><details class="faq-item"><summary><span>Preciso reservar?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Para grupos e datas especiais, sim. Chame no WhatsApp e a equipe confirma a disponibilidade.</p></details><details class="faq-item"><summary><span>Tem mesa para grupos?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Fale com a equipe pelo WhatsApp com o número de pessoas e a data. A casa organiza a mesa.</p></details><details class="faq-item"><summary><span>Qual o horário de funcionamento?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Os horários da semana estão nesta página. Em feriados, confirme pelo WhatsApp.</p></details><details class="faq-item"><summary><span>Onde fica?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>O endereço e o mapa estão aqui na página.</p></details></div>
+  </div>
+</section>
+<section class="gmx gmx-gallery" id="fotos" aria-labelledby="gmx-fotos-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Google Maps · 5 fotos</p><h2 id="gmx-fotos-title">O lugar em imagens.</h2><p>Todas as fotos públicas que o perfil do Google Maps expõe para Pizzaria Venusta, incluindo imagens de avaliações quando existem.</p></div><div class="gmx-gallery-grid"><figure class="gmx-shot"><a href="assets/foto-1.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 1 em tamanho maior"><img src="assets/foto-1.jpg" alt="Pizzaria Venusta — Foto principal do perfil no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto principal do perfil no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-2.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 2 em tamanho maior"><img src="assets/foto-2.jpg" alt="Pizzaria Venusta — Foto de Charles william no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Charles william no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-3.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 3 em tamanho maior"><img src="assets/foto-3.jpg" alt="Pizzaria Venusta — Foto de Sthefaniee Almeida no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Sthefaniee Almeida no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-4.png" target="_blank" rel="noopener" aria-label="Abrir foto 4 em tamanho maior"><img src="assets/foto-4.png" alt="Pizzaria Venusta — Foto de Priscila Concheta Martins Silva no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Priscila Concheta Martins Silva no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-5.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 5 em tamanho maior"><img src="assets/foto-5.jpg" alt="Pizzaria Venusta — Foto de Mayara Rodrigues no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Mayara Rodrigues no Google Maps</figcaption></figure></div><p class="gmx-source">Fotos públicas do perfil no Google Maps. Clique para abrir cada imagem.</p></div></section><section class="gmx gmx-data" id="ficha-google" aria-labelledby="gmx-data-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Ficha pública · Google Maps</p><h2 id="gmx-data-title">Tudo o que o Google mostra sobre este lugar.</h2><p>Reunimos as informações públicas do perfil: contato, endereço, horários, categorias, comodidades, reputação, links e dados de localização. Campos vazios simplesmente não aparecem.</p></div><div class="gmx-data-grid"><article class="gmx-card gmx-card-wide"><h3>Localização completa</h3><p class="gmx-copy">Av. Luzitana, 1050, Parque Ribeirao Preto, Ribeirão Preto - São Paulo, 14031-240</p><ul class="gmx-tags"><li>Plus Code: R527+93 Parque Ribeirao Preto, Ribeirão Preto - SP</li><li>-21.199056, -47.837326</li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=-21.1990561%2C-47.8373261" target="_blank" rel="noopener">Traçar rota</a><a class="gmx-link" href="https://www.google.com/maps/place/Pizzaria+Venusta/@-21.1990561,-47.8373261,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bfd1a8c5b661:0xd1a7ac1674d00805!8m2!3d-21.1990561!4d-47.8373261!16s%2Fg%2F11h6ys38g7?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a></div></article><article class="gmx-card "><h3>Contato</h3><ul class="gmx-rows"><li><span>Telefone</span><a href="tel:+5516988775135">(16) 98877-5135</a></li><li><span>WhatsApp</span><a href="https://wa.me/5516988775135" target="_blank" rel="noopener">Conversar</a></li></ul></article><article class="gmx-card "><h3>Categorias no Google</h3><ul class="gmx-tags"><li>Pizzaria</li></ul></article><article class="gmx-card gmx-card-wide"><h3>Horários da semana</h3><ul class="gmx-hours"><li class=""><span>Segunda-feira</span><strong>18:00–00:20</strong></li><li class=""><span>Terça-feira</span><strong>18:00–00:20</strong></li><li class=""><span>Quarta-feira</span><strong>17:00–00:20</strong></li><li class=""><span>Quinta-feira</span><strong>18:00–00:20</strong></li><li class="is-today"><span>Sexta-feira · hoje</span><strong>18:00–00:20</strong></li><li class=""><span>Sábado</span><strong>18:00–00:20</strong></li><li class=""><span>Domingo</span><strong>18:00–00:20</strong></li></ul></article><article class="gmx-card gmx-card-wide"><h3>Reputação no Google</h3><div class="gmx-rating"><div><strong>4,6</strong><span class="gmx-stars" aria-hidden="true">★★★★★</span></div><p>192 avaliações públicas · média 4,6.</p></div><ul class="gmx-bars"><li><span class="gmx-bar-label">5 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:82%"></span></span><span class="gmx-bar-count">157</span></li><li><span class="gmx-bar-label">4 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:9%"></span></span><span class="gmx-bar-count">17</span></li><li><span class="gmx-bar-label">3 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:1%"></span></span><span class="gmx-bar-count">1</span></li><li><span class="gmx-bar-label">2 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:2%"></span></span><span class="gmx-bar-count">4</span></li><li><span class="gmx-bar-label">1 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:7%"></span></span><span class="gmx-bar-count">13</span></li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/place/Pizzaria+Venusta/@-21.1990561,-47.8373261,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bfd1a8c5b661:0xd1a7ac1674d00805!8m2!3d-21.1990561!4d-47.8373261!16s%2Fg%2F11h6ys38g7?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas no Google</a></div></article><article class="gmx-card gmx-card-wide"><h3>Comodidades, serviços e acessibilidade</h3><div class="gmx-about-group"><h4>Acessibilidade</h4><ul class="gmx-tags"><li>Assento com acessibilidade para pessoas em cadeira de rodas</li><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></div></article></div><details class="gmx-technical"><summary>Dados técnicos do perfil público</summary><dl><dt>Plus Code</dt><dd>R527+93 Parque Ribeirao Preto, Ribeirão Preto - SP</dd><dt>Coordenadas</dt><dd>-21.199056, -47.837326</dd><dt>Place ID</dt><dd>ChIJYbbFqNG_uZQRBQjQdBasp9E</dd><dt>CID</dt><dd>15107232687486666757</dd><dt>Data ID</dt><dd>0x94b9bfd1a8c5b661:0xd1a7ac1674d00805</dd><dt>Fuso horário</dt><dd>America/Sao_Paulo</dd><dt>Perfil do proprietário</dt><dd><a href="https://www.google.com/maps/contrib/108562460665651548766" target="_blank" rel="noopener">Pizzaria Venusta (proprietário)</a></dd></dl></details><p class="gmx-source">Fonte: perfil público no Google Maps, consultado em 11/12/2026. Informações e fotos podem ser atualizadas pelo Google ou pelos proprietários.</p></div></section>
+<section class="cta">
+  <div class="wrap cta-grid">
+    <div><h2>Guarde uma mesa com a gente.</h2><p>Chame no WhatsApp e diga quantas pessoas vêm. A gente confirma o horário e espera por você.</p></div>
+    <a class="btn" href="https://wa.me/5516988775135" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><strong>Pizzaria Venusta</strong>Pizzaria · Parque Ribeirao Preto, Ribeirao Preto</div>
+    <div>Av. Luzitana, 1050, Parque Ribeirao Preto, Ribeirão Preto - São Paulo, 14031-240</div>
+    <div>© 2026 · Dados públicos do Google Maps</div>
+  </div>
+</footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Pizzaria Venusta","description":"Pizzaria Venusta: Pizzaria. Parque Ribeirao Preto, Ribeirao Preto. nota 4,6 no Google. endereço, horários, fotos e contato","telephone":"(16) 98877-5135","address":{"@type":"PostalAddress","streetAddress":"Av. Luzitana, 1050","addressLocality":"Ribeirao Preto","addressRegion":"São Paulo","postalCode":"14031-240","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.6,"reviewCount":192},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.png","assets/foto-5.jpg"],"geo":{"@type":"GeoCoordinates","latitude":-21.1990561,"longitude":-47.8373261},"hasMap":"https://www.google.com/maps/place/Pizzaria+Venusta/@-21.1990561,-47.8373261,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bfd1a8c5b661:0xd1a7ac1674d00805!8m2!3d-21.1990561!4d-47.8373261!16s%2Fg%2F11h6ys38g7?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D","sameAs":["https://www.google.com/maps/place/Pizzaria+Venusta/@-21.1990561,-47.8373261,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bfd1a8c5b661:0xd1a7ac1674d00805!8m2!3d-21.1990561!4d-47.8373261!16s%2Fg%2F11h6ys38g7?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"],"identifier":["ChIJYbbFqNG_uZQRBQjQdBasp9E","15107232687486666757","0x94b9bfd1a8c5b661:0xd1a7ac1674d00805"],"knowsAbout":["Pizzaria"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Assento com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Banheiro com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Monday","opens":"18:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Tuesday","opens":"18:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Wednesday","opens":"17:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Thursday","opens":"18:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Friday","opens":"18:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Saturday","opens":"18:00","closes":"00:20"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Sunday","opens":"18:00","closes":"00:20"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Charles william"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Pizza muito boa. Bem recheada, Massa leve eu recomendo.","datePublished":"2026-08-05T10:55:10.249187Z"},{"@type":"Review","author":{"@type":"Person","name":"Sthefaniee Almeida"},"reviewRating":{"@type":"Rating","ratingValue":4,"bestRating":5,"worstRating":1},"reviewBody":"Estou viciada em pedir na pizza de lombo, é deliciosa!!! Só uma observação a pizzaria, a maioria da pizzaria tem a opção com lombo com catupiry, e quando peço o adicional acaba saindo mais cara de outros locais! Acho que podiam pensar em adequar! Para melhorar!","datePublished":"2025-12-26T18:02:49.524344Z"},{"@type":"Review","author":{"@type":"Person","name":"Priscila Concheta Martins Silva"},"reviewRating":{"@type":"Rating","ratingValue":1,"bestRating":5,"worstRating":1},"reviewBody":"Infelizmente eu gostava muito de ir nesta pizzaria , mas depois desse dia não vou mais . eles aumentaram o valor e diminuiram o tamanho. Achei que estava comendo uma pizza pequena de tão minúscula, viemos embora com fome , perdeu um cliente que pedia ou qdo não ia pessoalmente comer. Isso que é querer tirar vantagem sem ser o correto. É triste ver um lugar que eu gostava tanto mudando para pior. Já indiquei essa pizzaria para várias pessoas, mas agora não posso mais recomendá-la.","datePublished":"2025-03-30T00:00:49.014483Z"},{"@type":"Review","author":{"@type":"Person","name":"Jamilly Souza"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Tudo nota mil, atendimento, agilidade com a entrega, simplesmente tudo sensacional. Todas as comidas com explosão de sabores!!! Indico sempre 🤩","datePublished":"2025-11-23T22:40:09.037664Z"},{"@type":"Review","author":{"@type":"Person","name":"Mayara Rodrigues"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"perfeito! suco de morango ótimo","datePublished":"2025-12-14T23:37:21.786575Z"}]}</script>
+</body>
+</html>
